@@ -1,0 +1,572 @@
+
+body {
+            font-family: 'Inter', sans-serif;
+            background-color: #8caee3;
+        }
+        .skewed-bg {
+            clip-path: polygon(0 0, 100% 0%, 100% 80%, 0% 100%);
+        }
+        .highlight-line::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 100%;
+            height: 4px;
+            background-color: #ffd700;
+            border-radius: 9999px;
+        }
+        .carousel-container {
+            -ms-overflow-style: none; 
+            scrollbar-width: none; 
+        }
+        .carousel-container::-webkit-scrollbar {
+            display: none; 
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+        }
+        .skewed-bg {
+            clip-path: polygon(0 0, 100% 0%, 100% 80%, 0% 100%);
+        }
+        .highlight-line::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 100%;
+            height: 4px;
+            background-color: #ffd700;
+            border-radius: 9999px;
+        }
+        .carousel-container {
+            -ms-overflow-style: none; 
+            scrollbar-width: none; 
+        }
+        .carousel-container::-webkit-scrollbar {
+            display: none; 
+        }
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+         
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+        }
+        .skewed-bg {
+            clip-path: polygon(0 0, 100% 0%, 100% 80%, 0% 100%);
+        }
+        .highlight-line::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 100%;
+            height: 4px;
+            background-color: #ffd700;
+            border-radius: 9999px;
+        }
+        .carousel-container {
+            -ms-overflow-style: none;
+            scrollbar-width: none; 
+        }
+        .carousel-container::-webkit-scrollbar {
+            display: none; 
+        }
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+        .overlay::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+        }
+        /* FAKULTAS */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .highlight-line {
+            position: relative;
+        }
+        .highlight-line.active::after { 
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #166534; 
+        }
+       
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+        /* Sembunyikan scrollbar pada container horizontal (jika ada) */
+        .dosen-container::-webkit-scrollbar, .research-container::-webkit-scrollbar {
+            display: none;
+        }
+        .dosen-container, .research-container {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* Kelas kustom untuk tombol filter aktif/non-aktif */
+        .filter-btn-active {
+            @apply bg-green-800 text-white border-green-800 shadow-lg;
+        }
+        .filter-btn-inactive {
+            @apply bg-white text-gray-700 border-gray-300 hover:bg-gray-100 shadow-md;
+        }
+        
+        /* Styling yang dirapikan untuk Card Dosen */
+        .dosen-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid #e5e7eb; 
+            overflow: hidden; /* Penting untuk gambar */
+        }
+        .dosen-card:hover {
+            transform: translateY(-6px) scale(1.02);
+            box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.1), 0 5px 10px -5px rgba(0, 0, 0, 0.04); /* Shadow lebih menonjol */
+        }
+        .dosen-image {
+             width: 100%;
+             height: 160px; /* Tinggi gambar yang konsisten */
+             object-fit: cover;
+             border-bottom: 4px solid; /* Garis bawah sebagai pemisah */
+        }
+
+        /* Styling untuk Carousel Galeri */
+        #gallery-track {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        .carousel-slide {
+            flex: 0 0 100%;
+            width: 100%;
+            height: 400px; /* Tinggi yang konsisten */
+            position: relative;
+            overflow: hidden;
+        }
+        /* Responsive Carousel Display (Tampilan yang dirapikan) */
+        @media (min-width: 768px) { /* md: Tampilkan 2 gambar */
+             .carousel-slide {
+                flex: 0 0 50%;
+                width: 50%;
+             }
+        }
+        @media (min-width: 1024px) { /* lg: Tampilkan 3 gambar */
+             .carousel-slide {
+                flex: 0 0 33.333%;
+                width: 33.333%;
+             }
+        }
+        .gallery-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+        .carousel-slide:hover .gallery-image {
+            transform: scale(1.05); /* Efek zoom halus saat hover */
+        }
+
+        /* Tombol navigasi */
+        .carousel-nav-btn {
+            background-color: rgba(22, 101, 52, 0.8); /* green-800 semi-transparan */
+            color: white;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .carousel-nav-btn:hover {
+            background-color: #166534; /* green-800 solid */
+            transform: scale(1.1);
+        }
+        
+        /* KONTAK */
+         body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+        /* Efek interaktif untuk link navigasi */
+        .nav-link-item {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        .nav-link-item::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 0;
+            height: 2px;
+            background-color: #fcd34d;
+            transition: width 0.3s ease;
+        }
+        .nav-link-item:hover::after {
+            width: 100%;
+        }
+        .dropdown-menu {
+            transition: all 0.3s ease-in-out;
+            transform: translateY(10px);
+            opacity: 0;
+            pointer-events: none;
+        }
+        .dropdown:hover .dropdown-menu {
+            display: block;
+            transform: translateY(0);
+            opacity: 1;
+            pointer-events: auto;
+        }
+        /* Efek interaktif untuk kartu dan elemen utama */
+        .interactive-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .interactive-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Gaya khusus untuk div latar belakang gambar */
+        .contact-background {
+            background-image: url('https://images.unsplash.com/photo-1542435503-956c469947f6?fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .contact-background::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.6); /* Lapisan overlay semi-transparan */
+            border-radius: 12px;
+        }
+        .contact-content {
+            position: relative;
+            z-index: 10;
+        }
+        /* MAHASISA */
+         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #4a413a; 
+        }
+        .text-gray-700, .text-gray-800 {
+            color: inherit !important; 
+        }
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+        /* Highlight line for active navigation item */
+        .highlight-line::after {
+            content: '';
+            display: block;
+            width: 100%;
+            height: 2px;
+            background-color: theme('colors.yellow.400');
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            transform: scaleX(0);
+            transition: transform 0.3s ease-in-out;
+        }
+        .highlight-line:hover::after,
+        .highlight-line.active::after {
+            transform: scaleX(1);
+        }
+        .highlight-line.active {
+            color: theme('colors.black');
+        }
+        /* Card Styles */
+        .info-card {
+            border-left: 4px solid;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .mahasiswa-card .info-card {
+            border-left-color: theme('colors.blue.500');
+        }
+        .mahasiswa-card .info-card:hover {
+             transform: translateY(-2px);
+             box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        /* Modal and Loader Styles */
+        .modal {
+            display: none;
+        }
+        .modal.open {
+            display: flex;
+        }
+        .loader {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #3b82f6; /* Blue-500 */
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Animation Styles for Animate on Scroll (AOS) */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+        }
+        .fade-in-up-active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .fade-in-header {
+            transition-delay: 0.1s;
+        }
+
+        /* Gallery Modal Styles */
+        #gallery-modal {
+            display: none;
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+        #gallery-modal.open {
+            display: flex;
+        }
+        
+        /* CAROUSEL/SLIDER STYLES */
+        .slider-container {
+            display: flex;
+            transition: transform 0.5s ease-in-out; /* Animasi geser */
+        }
+        .slide-item {
+            flex: 0 0 100%; /* Setiap slide mengambil 100% lebar container */
+        }
+        .slide-item img {
+            max-height: 450px; /* Batas tinggi untuk tampilan desktop */
+            object-fit: cover;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        @media (max-width: 768px) {
+            .slide-item img {
+                max-height: 300px;
+            }
+        }
+        
+        /* YouTube Embed Wrapper for Responsive Aspect Ratio */
+        .video-responsive {
+            overflow: hidden;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            position: relative;
+            height: 0;
+        }
+        .video-responsive iframe {
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 100%;
+            position: absolute;
+        }
+        /* PROFIL */
+         body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Latar belakang */
+        }
+        /* Style untuk garis hover pada navigasi - Menggunakan warna Mocca */
+        .highlight-line::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: #6F4E37; /* Mocca accent */
+            transform: scaleX(0); 
+            transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .highlight-line:hover::after {
+            transform: scaleX(1);
+        }
+        .highlight-line.active::after {
+             transform: scaleX(1); /* Garis permanen untuk link aktif */
+        }
+        
+        /* Gradient overlay for Visi Misi Card - Menggunakan border Mocca */
+        .visi-card {
+            background: #f9fafb; /* Light gray background */
+            border-left: 6px solid #6F4E37;
+        }
+
+        /* Custom style for Dean Photo Animation */
+        .dean-photo {
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            transform-style: preserve-3d;
+            will-change: transform, box-shadow; 
+        }
+        .dean-photo:hover {
+            transform: scale(1.05) rotateY(3deg) rotateX(1deg); 
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.2); 
+        }
+
+        /* Scroll Animation effect - Base style for slide-up/fade-in */
+        .scroll-animate {
+            opacity: 0;
+            transform: translateY(40px);
+            /* Transisi kini hanya mengatur durasi dasar, delay akan diatur melalui JS */
+            transition: opacity 1s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .scroll-animate.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .hero-overlay {
+            background: linear-gradient(to top, rgba(17, 24, 39, 0.85) 0%, rgba(17, 24, 39, 0) 100%);
+        }
+        
+        /* Transisi Konten Dekan/Wakil Dekan */
+        .content-fade {
+            transition: opacity 1s ease-in-out; 
+        }
+        .content-fade.fading {
+            opacity: 0;
+        }
+        .content-fade.visible {
+            opacity: 1;
+        }
+
+        /* Style untuk Galeri Kampus */
+        .gallery-item-wrapper {
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .gallery-item-wrapper:hover {
+            transform: translateY(-5px); 
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+        }
+        .gallery-image {
+            transition: transform 0.3s ease;
+        }
+        .gallery-item-wrapper:hover .gallery-image {
+            transform: scale(1.02); 
+        }
+        
+        /* Style untuk Lightbox (Modal) - Hover menggunakan warna Mocca */
+        .lightbox-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            display: none; 
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+        .lightbox-container {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .lightbox-content {
+            max-width: 100%;
+            max-height: 80vh; 
+            border-radius: 1rem;
+            object-fit: contain;
+        }
+        .lightbox-caption {
+            color: #fff;
+            padding: 10px 20px;
+            text-align: center;
+            font-size: 1rem;
+            max-width: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 0 0 1rem 1rem;
+            margin-top: -10px; 
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #fff;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .lightbox-close:hover {
+            color: #6F4E37; /* Mocca hover */
+        }
+        /* Mobile adjustment for close button */
+        @media (max-width: 640px) {
+            .lightbox-close {
+                top: 10px;
+                right: 15px;
+                font-size: 30px;
+            }
+        }
+        /* TETANG */
+         /* Gaya dasar */
+        body {
+            background-color: #f8fafc; /* Latar belakang cerah */
+        }
+        
+        /* Garis hover pada navigasi (Mocca) */
+        .highlight-line::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%) scaleX(0); 
+            width: 100%;
+            height: 2px;
+            background-color: '#6F4E37'; /* Mocca accent */
+            transition: transform 0.3s ease-in-out;
+        }
+        /* PENTING: Menu LAYANAN tetap aktif */
+        .highlight-line:hover::after, .highlight-line.active::after {
+            transform: translateX(-50%) scaleX(1);
+        }
+        
+        /* Efek Fade-in saat elemen terlihat */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.in-view {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Efek hover pada card untuk kedalaman */
+        .card-hover {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        /* Styling untuk card berita agar gambar bisa diklik */
+        .news-item {
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        .news-item:hover {
+            transform: scale(1.02);
+        }
